@@ -1,6 +1,9 @@
 # Business-Insights-360
 
-## Live Dashboard: _[Business Insights 360]_
+A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain and Executive teams one place to track performance. Built with MySQL, Power Query and DAX.
+
+**Tools:** Power BI, MySQL, DAX, DAX Studio, SharePoint
+
 ## Home Page :
 
 
@@ -14,7 +17,7 @@
 
 - **Values in Millions(₹):** Values in the Dashboard are in Millions ₹.
 
-- **Sales data loaded till mmm/yy:** Sales data provided in the data base is up to the date "mmm/yy".
+- **Sales data loaded till mmm/yy:** Sales data provided in the database is up to the date "mmm/yy".
 
 
 ## Finance View :
@@ -25,8 +28,8 @@
 
 - **KPI Visuals:** KPI Visuals for Net Sales, Gross Margin % and Net Profit %, compared with their benchmark values(Last Year/Targets).
 
-- **Profit & Loss Statement** A summary of a company's revenues, expenses, and profits/losses over a given period of time.
-
+- **Profit & Loss Statement:** A summary of a company's revenues, expenses, and profits/losses over a given period of time.
+- 
 - **Top/Bottom Customers by Net Sales:** The two lower visuals give the insights about the Top & Bottom Customers and Products according to their Net Sales contribution.
 
 ## Sales View :
@@ -65,7 +68,7 @@
 
 - **KPI Visuals:** KPI Visuals for Forecast Accuracy, Net Error and ABS Error compared with their benchmark values(Last year).
 
-- **Accuracy/Net Error Trend:** Monthly Distribution of Net Error and Forecast Accuracy (cuurent and last year) using a Line and Clustered Column Chart.
+- **Accuracy/Net Error Trend:** Monthly Distribution of Net Error and Forecast Accuracy (current and last year) using a Line and Clustered Column Chart.
 
 - **Key Metrics by Products:** Distribution of Key metrics based on products for the Supply Chain Team.
 
@@ -79,24 +82,29 @@
 
 - **Revenue Distribution by Division and by Channel** using two respective Donut Charts.
 
-- **Key Insights by Subzone**
+- **Insights by Subzone**: Net Sales, Gross Margin % and Net Profit % broken down by subzone.
 
-- **Yearly Trend of Net Sales, Gross Margin %, Net Profit % and PC Market Share %** using a Line and Clustered Colmun Chart.
-- 
+- **Yearly Trend of Net Sales, Gross Margin %, Net Profit % and PC Market Share %** using a Line and Clustered Column Chart.
+
 ## Technical Skills:
-- [x]	Proficiency in ETL methodology (Extract, Transform, Load).
-- [x]	Skills to generate a date table using Power Query.
-- [x]	Ability to derive fiscal months and quarters.
-- [x]	Establishing data model relationships in Model View.
-- [x]	Proficiency in incorporating supplementary data into an existing data model.
-- [x]	Utilizing DAX to create calculated columns and tables.
-- [x]	Using different visuals to represent Key Insights.
-- [x]	Used MySQL Database to load and retrieve the data.
-- [x]	Optimized the size of the file using DAX Studio.
-- [x]	Used Tooltips to show the trend.
+- Proficiency in ETL methodology (Extract, Transform, Load).
+- Skills to generate a date table using Power Query.
+- Ability to derive fiscal months and quarters.
+- Establishing data model relationships in Model View.
+- Proficiency in incorporating supplementary data into an existing data model.
+- Utilizing DAX to create calculated columns and tables.
+- Using different visuals to represent Key Insights.
+- Used MySQL Database to load and retrieve the data.
+- Optimized the size of the file using DAX Studio.
+- Used Tooltips to show the trend.
 
 ## Soft Skills:
-- [x]	Refined understanding of Finance, Sales, Marketing, Supply Chain and Executives.
-- [x]	Designing user-centric Dashborads with empathy in mind.
-- [x]	Optimization of Dashboards generation through meticulous fine-tuning and implementing Cloud Storage(Sharepoint).
-- [x]	Stakeholder Management and manageing their requirement.
+- Refined understanding of Finance, Sales, Marketing, Supply Chain and Executives.
+- Designing user-centric Dashboards with empathy in mind.
+- Optimization of Dashboards generation through meticulous fine-tuning and implementing Cloud Storage(Sharepoint).
+- Stakeholder management and handling their requirements.
+
+## Contact
+- LinkedIn: [Chaitanya Srinivas Rayudu](https://www.linkedin.com/in/chaitanya-tech/)
+- Email: chaitanyasrinivas039@gmail.com
+
