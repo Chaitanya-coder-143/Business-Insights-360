@@ -1,12 +1,12 @@
 # Business-Insights-360
 
-## Live Dashboard: _[Business Insights 360](https://app.powerbi.com/Redirect?action=OpenApp&appId=bbf0caa7-dee2-482e-b029-87e1e5565eab&ctid=b5f86f36-3df0-46d1-beb7-50fa19e96f79)_
+## Live Dashboard: _[Business Insights 360]_
 ## Home Page :
 
 
 - **View objective:** 
 
-    **1.** Created a _[Home Page](https://github.com/ARYANPOKHRIYAL/Business-Insights-360/blob/Aryan/Home-Page.pdf)_ fro the user to navigate to different Views in the Dashboard.
+    **1.** Created a _[Home Page](https://github.com/Chaitanya-coder-143/Business-Insights-360/blob/main/Home-Page.pdf)_ fro the user to navigate to different Views in the Dashboard.
 
     **2.** The Images have navigation to their respective Views.
 
