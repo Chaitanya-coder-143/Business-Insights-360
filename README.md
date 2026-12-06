@@ -6,7 +6,7 @@
 
 - **View objective:** 
 
-    **1.** Created a _[Home Page](https://github.com/Chaitanya-coder-143/Business-Insights-360/blob/main/Home-Page.pdf)_ fro the user to navigate to different Views in the Dashboard.
+    **1.** Created a _[Home Page](https://github.com/Chaitanya-coder-143/Business-Insights-360/blob/main/Home-Page.pdf)_ for the user to navigate to different Views in the Dashboard.
 
     **2.** The Images have navigation to their respective Views.
 
