@@ -5,6 +5,7 @@ A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain an
 **Tools:** Power BI, MySQL, DAX, DAX Studio, SharePoint
 
 ## Home Page :
+![Home Page](Images/home-page.png)
 
 
 - **View objective:** 
@@ -21,6 +22,7 @@ A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain an
 
 
 ## Finance View :
+![Finance View](Images/finance-view.png)
 
 - **View objective:** 
 
@@ -29,10 +31,11 @@ A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain an
 - **KPI Visuals:** KPI Visuals for Net Sales, Gross Margin % and Net Profit %, compared with their benchmark values(Last Year/Targets).
 
 - **Profit & Loss Statement:** A summary of a company's revenues, expenses, and profits/losses over a given period of time.
-- 
+ 
 - **Top/Bottom Customers by Net Sales:** The two lower visuals give the insights about the Top & Bottom Customers and Products according to their Net Sales contribution.
 
 ## Sales View :
+![Sales View](Images/sales-view.png)
 
 - **View objective:** 
 
@@ -47,6 +50,7 @@ A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain an
 - **Key Metrics by Products:** Donut Charts showing important metrics(Net Sales, Total Post Invoice Deductions, Pre Invoice Deductions, COGS, Gross Margin) Distribution for the specific fiscal year.
 
 ## Marketing View :
+![Marketing View](Images/marketing-view.png)
 
 - **View objective:** 
 
@@ -61,6 +65,7 @@ A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain an
 - **Unit Economics:** Insights about the Individual customer's breakdown of Key Metrics(COGS and Gross Margin) in a Donut Chart, and about the Net Profit made after Operational Expenses using a Waterfall chart.
 
 ## Supply Chain View :
+![Supply Chain View](Images/supply-chain-view.png)
 
 - **View objective:** 
 
@@ -73,6 +78,7 @@ A Power BI dashboard suite that gives Finance, Sales, Marketing, Supply Chain an
 - **Key Metrics by Products:** Distribution of Key metrics based on products for the Supply Chain Team.
 
 ## Executive View :
+![Executive View](Images/executive-view.png)
 
 - **View objective:** 
 
